@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#06231a">
+<title>Nissan ARIYA by CDAV.IO</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="#/connect" aria-label="Nissan ARIYA by CDAV.IO">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="36" height="36"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8ffe2"/><stop offset="1" stop-color="#27c48d"/></linearGradient></defs><circle cx="20" cy="20" r="17" fill="none" stroke="url(#bm)" stroke-width="2.2"/><path d="M11.5 26.5 20 10.5l8.5 16M15 21.5h10" fill="none" stroke="url(#bm)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>Nissan ARIYA</strong>
+        <span>by CDAV.IO</span>
+      </span>
+    </a>
+    <div class="top-right">
+      <span class="top-meta"><span id="appVersion">v1.0.0</span> · Read-only</span>
+      <button class="status-card" id="statusCard" type="button" title="Connection">
+        <span class="dot" id="statusDot"></span>
+        <span class="status-text">
+          <strong id="statusTitle">Not connected</strong>
+          <span id="statusSub">Open Connect to begin</span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main class="main">
+    <header class="page-h">
+      <div class="page-h-text">
+        <div class="page-h-row">
+          <h1 id="pageTitle">Connect</h1>
+          <span class="chip chip-test" id="testChip" hidden>Test Mode</span>
+        </div>
+        <p id="pageSub"></p>
+      </div>
+      <div class="page-actions" id="pageActions"></div>
+    </header>
+    <section class="page" id="page" aria-live="off"></section>
+  </main>
+</div>
+
+<nav class="dock glass" id="nav" aria-label="Main navigation"></nav>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="modal-layer" id="modalLayer" hidden></div>
+
+<script src="js/core.js"></script>
+<script src="js/ariya-db.js"></script>
+<script src="js/elm.js"></script>
+<script src="js/simulator.js"></script>
+<script src="js/vehicle.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/screens/connect.js"></script>
+<script src="js/screens/battery.js"></script>
+<script src="js/screens/drive.js"></script>
+<script src="js/screens/cells.js"></script>
+<script src="js/screens/dtc.js"></script>
+<script src="js/screens/check.js"></script>
+<script src="js/screens/console.js"></script>
+<script src="js/screens/settings.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
