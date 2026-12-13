@@ -16,7 +16,11 @@ every trouble code in all 35 control units. Wrapped in liquid glass, and strictl
 
 <br>
 
-![Drive screen with live speed, power, range and trip computer](docs/drive.jpg)
+### [▶ Open the live demo](https://cdavio.github.io/Nissan-ARIYA-by-CDAV.IO/?demo#/drive)
+
+Runs in Chrome or Edge with Test Mode already started. Nothing to install.
+
+[![Drive screen with live speed, power, range and trip computer](docs/drive.jpg)](https://cdavio.github.io/Nissan-ARIYA-by-CDAV.IO/?demo#/drive)
 
 </div>
 
@@ -54,7 +58,15 @@ every trouble code in all 35 control units. Wrapped in liquid glass, and strictl
 
 The menu sits in a dock at the bottom of the window.
 
-## Start the app
+## Live demo
+
+**<https://cdavio.github.io/Nissan-ARIYA-by-CDAV.IO/?demo#/drive>**
+
+The hosted page is the full app. Test Mode, USB, Bluetooth and Bluetooth LE adapters all
+work there in Chrome or Edge. Only Wi-Fi adapters need the local version below, because a
+web page cannot open a raw network connection.
+
+## Start the app on your Mac
 
 You need a Mac, **Google Chrome** (or Microsoft Edge) and **Node.js 18 or newer**.
 
