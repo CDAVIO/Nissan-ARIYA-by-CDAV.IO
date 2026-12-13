@@ -16,6 +16,10 @@ every trouble code in all 35 control units. Wrapped in liquid glass, and strictl
 
 <br>
 
+[Live demo](#live-demo) · [Install](#install-on-your-mac) · [Test Mode](#test-mode-first) · [Connect to the car](#connect-to-the-car) · [Safety](#safety-rules-the-app-enforces) · [Credits](#credits-and-licence)
+
+<br>
+
 ### [▶ Open the live demo](https://cdavio.github.io/Nissan-ARIYA-by-CDAV.IO/?demo#/drive)
 
 Runs in Chrome or Edge with Test Mode already started. Nothing to install.
@@ -24,16 +28,18 @@ Runs in Chrome or Edge with Test Mode already started. Nothing to install.
 
 </div>
 
-## Why you will like it
+## Highlights
 
-- ⚡ **Live, not laggy.** Speed, power, regeneration, range and a trip computer, refreshed many times a second.
-- 🔋 **The battery, honestly.** State of charge, health, energy, temperatures, power limits and all **96 cell voltages**, each measured against the pack at the same instant.
-- 🩺 **A full check in one click.** Nine areas, around thirty checks and a report you can save.
-- 🛡️ **Safe by design.** The app only reads. It never clears codes, never writes settings, never runs tests, and it leaves safety systems alone.
-- 🧪 **Try it without a car.** Test Mode is a complete simulated Ariya, so you can explore everything before you own an adapter.
-- 🤖 **Sets itself up.** It recognises the 63 kWh or 87 kWh pack from the car's own data.
-- 🔒 **Private.** No account, no cloud, no tracking. Everything stays on your Mac.
-- 🪶 **Nothing to install.** No build step and no dependencies: one folder and a double-click.
+| Feature | What you get |
+| --- | --- |
+| **Live driving data** | Speed, power, regeneration, range and a trip computer, refreshed many times a second. |
+| **The battery in depth** | State of charge, health, energy, temperatures, power limits and all **96 cell voltages**, each measured against the pack at the same instant. |
+| **Full check in one click** | Nine areas, around thirty checks and a report you can save. |
+| **Safe by design** | The app only reads. It never clears codes, never writes settings, never runs tests, and it leaves safety systems alone. |
+| **Test Mode** | A complete simulated Ariya, so you can explore everything before you own an adapter. |
+| **Automatic setup** | Recognises the 63 kWh or 87 kWh pack from the car's own data. |
+| **Private** | No account, no cloud, no tracking. Your data never leaves your computer. |
+| **Nothing to build** | No build step and no dependencies: one folder and a double-click. |
 
 <div align="center">
 
@@ -63,30 +69,32 @@ The menu sits in a dock at the bottom of the window.
 **<https://cdavio.github.io/Nissan-ARIYA-by-CDAV.IO/?demo#/drive>**
 
 The hosted page is the full app. Test Mode, USB, Bluetooth and Bluetooth LE adapters all
-work there in Chrome or Edge. Only Wi-Fi adapters need the local version below, because a
+work there in Chrome or Edge. Only Wi-Fi adapters need the installed version below, because a
 web page cannot open a raw network connection.
 
-## Start the app on your Mac
+## Install on your Mac
 
-You need a Mac, **Google Chrome** (or Microsoft Edge) and **Node.js 18 or newer**.
+| Requirement | Version |
+| --- | --- |
+| macOS | any recent version |
+| Google Chrome or Microsoft Edge | current |
+| Node.js | 18 or newer |
 
-1. Download this repository and open the folder.
+1. [Download the app](https://github.com/CDAVIO/Nissan-ARIYA-by-CDAV.IO/archive/refs/heads/main.zip) and unzip it.
 2. Double-click **`Start Nissan ARIYA.command`**.
    The first time, macOS may ask for confirmation: right-click the file and choose **Open**.
 3. The app opens in its own window. Keep the small Terminal window open while you use it;
    close it to stop the app.
 
-You can also start it from a terminal:
+Prefer the command line? Run the launcher's server yourself and open the address it prints:
 
 ```bash
 node server.js
 ```
 
-Then open <http://localhost:4173> in Chrome. For a quick look, <http://localhost:4173/?demo#/drive>
-starts Test Mode straight away.
-
-The local server has no dependencies. It listens on `127.0.0.1` only, serves the app and
-bridges Wi-Fi adapters (a browser cannot open a raw network socket by itself).
+The app runs entirely on your Mac. Its built-in server has no dependencies, is not reachable
+from your network, and exists for one reason: to bridge Wi-Fi adapters, which a web page
+cannot reach by itself.
 
 ## Test Mode first
 
@@ -110,7 +118,7 @@ The OBD port is under the dashboard on the driver's side.
 | USB | **USB or Bluetooth** → choose the serial port | The most reliable choice on a Mac. |
 | Bluetooth Classic | Pair it in macOS first, then **USB or Bluetooth** | It appears as a serial port once paired. |
 | Bluetooth LE | **Bluetooth LE** → scan | Uses the common ELM327 BLE services. |
-| Wi-Fi | Join the adapter's network, then **Wi-Fi** | Needs the local server (the launcher starts it). |
+| Wi-Fi | Join the adapter's network, then **Wi-Fi** | Needs the installed version; the launcher takes care of it. |
 
 Choose an adapter that handles **29-bit CAN identifiers, custom headers and flow control**.
 The Ariya's powertrain modules need all three. Adapters built on a genuine ELM327 or an
@@ -184,7 +192,7 @@ js/elm.js                  ELM327 driver and the four transports
 js/simulator.js            simulated Ariya and virtual adapter (Test Mode)
 js/vehicle.js              reading rules, live polling, derived values
 js/screens/*.js            the eight screens
-server.js                  local server and Wi-Fi bridge
+server.js                  built-in server and Wi-Fi bridge
 tests/selftest.js          self-test
 Start Nissan ARIYA.command double-click launcher for macOS
 ```
